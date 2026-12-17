@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there, I'm Ayberk 👋
 
-<!--
-**ayberkinceoglu/ayberkinceoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 I'm learning game development with Unity and C#.
 
-Here are some ideas to get you started:
+I enjoy turning ideas into playable games and understanding how they work behind the scenes. Right now, I'm building my skills by recreating classic games and practicing programming fundamentals through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Projects
+
+- **[PongClone](https://github.com/ayberkinceoglu/PongClone)**: My take on the classic arcade game Pong.
+
+### 🛠️ Tools & Technologies
+
+- **Engine:** Unity
+- **Language:** C#
+- **Version Control:** Git & GitHub
+
+
+### 📫 Get in Touch
+
+Feel free to check out my projects and share your feedback. I'm always open to learning from others!
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/ayberk-inceo%C4%9Flu-988966306/)
+- 🎮 [itch.io](https://ayberkinceoglu.itch.io/)
